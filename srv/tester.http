@@ -1,0 +1,19 @@
+####post
+Post http://localhost:4004/odata/v4/PurchaseApproval/sendforapproval
+Content-Type: application/json
+
+{
+  "requestid" :12  
+}
+
+####post
+Post http://localhost:4004/odata/v4/PurchaseApproval/approveRequest
+Content-Type: application/json
+
+{
+  "requestid" :12,
+  "status" : "Pending"
+}
+
+
+
